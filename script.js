@@ -1,8 +1,3 @@
-let signs = ["rock", "paper", "scissors"]
-let humanScore = 0;
-let computerScore = 0;
-
-
 function getComputerChoice(){
     let choiceIndex = Math.floor(Math.random()*3);
     return signs[choiceIndex];
@@ -35,7 +30,23 @@ function playRound(humanChoice, computerChoice){
     }
 }
 
+function playGame(){
+    let signs = ["rock", "paper", "scissors"]
+    let humanScore = 0;
+    let computerScore = 0;
+
+    for(let round=0; round <5; round++){
+        playRound(getHumanChoice(), getComputerChoice());
+    }
+
+    if (humanScore > computerScore){
+        alert("You win!");
+    }
+    else if (humanScore < computerScore){
+        alert("You lose!")
+    }
+}
 
 //console.log(getComputerChoice())
 //console.log(getHumanChoice())
-console.log(playRound(getHumanChoice(), getComputerChoice()))
+//console.log(playRound(getHumanChoice(), getComputerChoice()))
