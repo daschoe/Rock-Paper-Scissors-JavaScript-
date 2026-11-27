@@ -36,7 +36,6 @@ function playRound(humanChoice, computerChoice){
 
 function playGame(){
     for(let round=0; round<5; round++){
-        console.log(round)
         playRound(getHumanChoice(), getComputerChoice());
     }
 
@@ -49,7 +48,3 @@ function playGame(){
 }
 
 playGame();
-
-//console.log(getComputerChoice())
-//console.log(getHumanChoice())
-//console.log(playRound(getHumanChoice(), getComputerChoice()))
