@@ -1,3 +1,5 @@
+let signs = ["rock", "paper", "scissors"]
+
 function getComputerChoice(){
     let choiceIndex = Math.floor(Math.random()*3);
     return signs[choiceIndex];
@@ -31,7 +33,6 @@ function playRound(humanChoice, computerChoice){
 }
 
 function playGame(){
-    let signs = ["rock", "paper", "scissors"]
     let humanScore = 0;
     let computerScore = 0;
 
