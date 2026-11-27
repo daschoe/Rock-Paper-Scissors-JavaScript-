@@ -47,6 +47,8 @@ function playGame(){
     }
 }
 
+playGame();
+
 //console.log(getComputerChoice())
 //console.log(getHumanChoice())
 //console.log(playRound(getHumanChoice(), getComputerChoice()))
