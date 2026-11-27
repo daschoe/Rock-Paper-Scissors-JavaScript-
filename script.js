@@ -5,4 +5,14 @@ function getComputerChoice(){
     return signs[choiceIndex];
 }
 
-console.log(getComputerChoice())
+function getHumanChoice() {
+    let choice = prompt("Choose you weapon");
+    choice = choice.toLowerCase();
+    if (signs.indexOf(choice) === -1){
+        choice = getHumanChoice();
+    }
+    return choice;
+}
+
+//console.log(getComputerChoice())
+console.log(getHumanChoice())
