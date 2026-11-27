@@ -1,4 +1,6 @@
 let signs = ["rock", "paper", "scissors"]
+let humanScore = 0;
+let computerScore = 0;
 
 function getComputerChoice(){
     let choiceIndex = Math.floor(Math.random()*3);
@@ -33,9 +35,6 @@ function playRound(humanChoice, computerChoice){
 }
 
 function playGame(){
-    let humanScore = 0;
-    let computerScore = 0;
-
     for(let round=0; round<5; round++){
         console.log(round)
         playRound(getHumanChoice(), getComputerChoice());
