@@ -43,9 +43,11 @@ function playRound(humanChoice, computerChoice){
     }
     if (humanScore >= 5){
         result_text.textContent = "You win!";
+        createRestartButton();
     }
     else if(computerScore >= 5){
         result_text.textContent = "You lose!";
+        createRestartButton();
     }
 }
 
@@ -53,4 +55,26 @@ function handleButton(e){
     let humanChoice = e.target.id;
     result_text.textContent = `You pressed ${humanChoice}\n`;
     playRound(humanChoice, getComputerChoice());
+}
+
+function createRestartButton(){
+    let restart = document.createElement("button");
+    restart.textContent = "Restart";
+    restart.addEventListener("click", restartGame);
+    result_text.appendChild(restart);
+    rock.disabled = true;
+    paper.disabled = true;
+    scissors.disabled = true;
+}
+
+function restartGame(e){
+    humanScore = 0;
+    humanTxt.textContent = "Human: 0"
+    computerScore = 0;
+    comuterTxt.textContent = "Computer: 0"
+    result_text.textContent = "";
+    rock.disabled = false;
+    paper.disabled = false;
+    scissors.disabled = false;
+    e.target.remove();
 }
